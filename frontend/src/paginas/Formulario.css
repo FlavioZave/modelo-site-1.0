@@ -1,0 +1,101 @@
+.formulario {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.form-container input {
+    padding: 14px 12px;
+    border-radius: 7px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-container select {
+    padding: 14px 12px;
+    border-radius: 7px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.form-container input:focus {
+    border-color: #df89eb;
+    outline: none;
+    box-shadow: 0 0 4px rgba(74, 74, 239, 0.4);
+}
+
+.botao-finalizar-form {
+    display: flex;
+    font-weight: bolder;
+    color: #b211c7;
+    justify-content: center;   /* centraliza horizontal */
+    align-items: center;        /* centraliza vertical */
+    gap: 6px;                   /* espaço entre o GIF e o texto */
+    padding: 10px 35px 10px 25px;         /* diminui o tamanho do botão */
+    height: auto;               /* remove o 10vh que deixava gigante */
+    font-size: 21px;            /* ajuste opcional */
+    width: fit-content;         /* botão com tamanho do conteúdo */
+    margin: 0 auto;             /* centraliza o botão no formulário */
+    border-radius: 35px;         /* deixa bonito */
+}
+
+.btn-light:hover {
+    background-color: #ffffff;
+}
+
+.btn-light {
+    background-color: #ffffff;
+    border-color: #d10ceb;
+}
+
+.botao-confirmar {
+    border-color: #b211c7;
+    font-weight: bold;
+    margin-top: 6px;
+    border-radius: 35px;
+}
+
+.botao-confirmar:hover {
+    background-color: #ffffff50;
+    border-color: #b211c7;
+    color: black;
+}
+
+/*----  SO TESTES ANIMATED GIF ------**/
+.tela-loading, .tela-final {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 70vh;
+  text-align: center;
+}
+
+.tela-loading img {
+  width: 150px;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 480px) {
+    .formulario {
+        padding: 12px;
+    }
+
+    .form-container input {
+        font-size: 15px;
+        padding: 12px;
+    }
+}
